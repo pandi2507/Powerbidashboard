@@ -1,1 +1,29 @@
+1. E-commerce Performance Dashboard
 
+A retail analytics suite built to help e-commerce teams optimize digital storefront performance.
+
+Key Features:
+- Global performance mapping across countries
+- Checkout flow analysis and conversion bottleneck identification
+- Streamlined interface for fast, data-driven decision-making
+- KPI tracking for digital retail metrics
+
+Skills demonstrated: Funnel analysis, geographic visualization, KPI dashboard design
+
+ Tech Stack
+- **Tool:** Microsoft Power BI Desktop
+- **Data Modeling:** Star schema, relationships, calculated columns
+- **Analysis:** DAX (measures, calculated tables)
+- **Visualization:** Custom pie charts, maps, KPI cards, slicers
+
+2. Sales & Profitability Dashboard
+
+An end-to-end sales analytics dashboard designed for stakeholders who need fast, data-driven answers.
+
+Key Features:
+- Profit & margin analysis across product lines
+- Total sales tracking across multiple dimensions (region, product, time)
+- Dynamic pie charts for regional performance breakdown
+- Interactive filters and drill-through for deeper analysis
+
+Skills demonstrated: Data modeling, DAX measures, interactive visualization design
