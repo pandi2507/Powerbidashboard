@@ -1,4 +1,5 @@
 1. E-commerce Performance Dashboard
+<img width="1820" height="925" alt="image" src="https://github.com/user-attachments/assets/a27ee7da-76b6-456e-91d9-c4b6c7e5162c" />
 
 A retail analytics suite built to help e-commerce teams optimize digital storefront performance.
 
