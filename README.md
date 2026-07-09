@@ -18,6 +18,7 @@ Skills demonstrated: Funnel analysis, geographic visualization, KPI dashboard de
 - **Visualization:** Custom pie charts, maps, KPI cards, slicers
 
 2. Sales & Profitability Dashboard
+<img width="1695" height="934" alt="image" src="https://github.com/user-attachments/assets/3502848a-d827-4131-ae04-44480c496538" />
 
 An end-to-end sales analytics dashboard designed for stakeholders who need fast, data-driven answers.
 
